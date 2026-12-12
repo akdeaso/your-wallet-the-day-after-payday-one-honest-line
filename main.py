@@ -10,16 +10,16 @@ import os
 import sys
 
 TEXT = (
-    "Friday I was fat with a paycheck; by Sunday rent, $89 sneakers "
-    "'for the gym' (still boxed) and a 2 a.m. delivery order left me "
-    "two coins and a loyalty card. I'm not empty, I'm a crime scene."
+    "Boss, Friday I was fat with a paycheck; by Sunday rent, $89 "
+    "sneakers 'for the gym' (still boxed), and a 2 a.m. delivery order "
+    "left me two coins and a loyalty card. I'm not empty. I'm a crime scene."
 )
 
 MAX_CHARS = 200
 
 FORBIDDEN = (
     tuple(chr(c) for c in range(0x00, 0x20))
-    + ("", "", " ", " ")
+    + ("\u007f", "\u0085", "\u2028", "\u2029")
 )
 
 
